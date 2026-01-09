@@ -1,0 +1,177 @@
+---
+title: App Settings and Preferences
+description: Customize your Strannyuga Strannik experience by adjusting settings for privacy, notifications, and user preferences.
+---
+
+## Overview
+
+Tailor Strannyuga Strannik, your ultimate neposeda companion for restless adventures, to match your needs. Manage account details, fine-tune privacy controls, set notification preferences, and adjust themes for accessibility. Access these options from the main menu to create a personalized experience.
+
+<Columns cols={2}>
+  <Card title="Quick Access" icon="settings" href="#accessing-settings">
+    Learn how to navigate to settings in seconds.
+  </Card>
+  <Card title="Privacy First" icon="shield" href="#privacy-controls">
+    Protect your data with granular controls.
+  </Card>
+  <Card title="Notifications" icon="bell" href="#notification-preferences">
+    Stay informed without overload.
+  </Card>
+  <Card title="Themes" icon="palette" href="#theme-settings">
+    Customize appearance and accessibility.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+  Save changes immediately after adjustments—most settings apply instantly without restart.
+</Callout>
+
+## Accessing Settings
+
+Reach the settings panel quickly from anywhere in the app.
+
+<Steps>
+  <Step title="Open Menu" icon="menu">
+    Click the profile icon in the top-right corner.
+  </Step>
+  <Step title="Select Settings" icon="settings">
+    Choose `Settings` from the dropdown menu.
+  </Step>
+  <Step title="Navigate Sections" icon="chevron-right">
+    Use the sidebar to jump to Account, Privacy, Notifications, or Themes.
+  </Step>
+</Steps>
+
+## Account Management Options
+
+Update your profile, manage linked accounts, and handle subscriptions directly.
+
+| Option | Description | Default |
+|--------|-------------|---------|
+| Display Name | Your visible username | Your email prefix |
+| Email | Primary contact for alerts | Registered email |
+| Linked Accounts | Connect Google or Apple | None |
+| Subscription | Upgrade to Pro | Free tier |
+
+<Expandable title="Advanced Account Actions" default-open="false">
+  Export your data as JSON or delete your account permanently. Use the `Export Data` button to download a file like:
+
+  ````json
+  {
+    "userId": "usr_12345",
+    "name": "Neposeda Traveler",
+    "preferences": {
+      "theme": "dark"
+    }
+  }
+  ````
+
+  Back up regularly to avoid data loss.
+</Expandable>
+
+## Privacy and Data Controls
+
+Control what Strannyuga Strannik tracks and shares.
+
+<Tabs>
+  <Tab title="Data Collection" icon="database">
+    Toggle options:
+
+    - Location history: Off by default
+    - Activity logs: On for Pro users
+    - Analytics sharing: Opt-out available
+
+    <Callout kind="alert">
+      Disabling location reduces personalized recommendations but enhances privacy.
+    </Callout>
+  </Tab>
+  <Tab title="Sharing Settings" icon="share">
+    Manage visibility:
+
+    | Share With | Status |
+    |------------|--------|
+    | Friends   | Public |
+    | Public Feed | Private |
+    | Third-Parties | Off |
+
+    Review connected apps and revoke access anytime.
+  </Tab>
+</Tabs>
+
+## Notification Preferences
+
+Customize alerts to fit your lifestyle.
+
+<CodeGroup tabs="Email,Push,In-App">
+  ````json
+  {
+    "email": {
+      "dailySummary": true,
+      "adventureAlerts": true
+    }
+  }
+  ````
+
+  ````json
+  {
+    "push": {
+      "highPriority": true,
+      "lowPriority": false
+    }
+  }
+  ````
+
+  ````json
+  {
+    "inApp": {
+      "newFeatures": true,
+      "friendRequests": true
+    }
+  }
+  ````
+</CodeGroup>
+
+Set frequencies: Real-time, Hourly, or Daily. Mute during focus hours (e.g., 10 PM - 7 AM).
+
+## Theme and Accessibility Settings
+
+Adapt the interface for comfort and needs.
+
+- **Theme**: Light, Dark, Auto (system-based)
+- **Font Size**: Small, Medium (default), Large, Extra Large
+- **High Contrast**: Enable for better visibility
+- **Motion Reduction**: Reduce animations for motion sensitivity
+
+<ExpandableGroup>
+  <Expandable title="Custom CSS (Advanced)" default-open="true">
+    Pro users can inject custom styles:
+
+    ````css
+    :root {
+      --brand-color: #3B82F6;
+    }
+    body {
+      font-size: 1.1rem;
+    }
+    ````
+
+    Apply via `Advanced > Custom Styles`.
+  </Expandable>
+  <Expandable title="Troubleshooting Themes">
+    If themes don't apply:
+
+    1. Clear cache
+    2. Restart app
+    3. Check system permissions
+
+    Contact support if issues persist.
+  </Expandable>
+</ExpandableGroup>
+
+## Best Practices
+
+- Review privacy settings monthly.
+- Test notifications after changes.
+- Use accessibility options if needed.
+
+Your customized setup enhances every neposeda journey in Strannyuga Strannik.

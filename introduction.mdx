@@ -1,0 +1,103 @@
+---
+title: Introduction to Strannyuga Strannik
+description: Discover the Neposeda mobile app, a dynamic tool for restless explorers, featuring key functionalities and quick navigation to get you started.
+---
+
+## Overview
+
+Strannyuga Strannik delivers the Neposeda mobile app, designed for restless explorers who crave constant motion and discovery. You track adventures, log restless moments, and uncover hidden gems on the go. This app transforms your fidgety energy into meaningful journeys with intuitive tools and real-time insights.
+
+## Key Features
+
+Neposeda packs powerful features to fuel your wandering spirit.
+
+<Columns cols={3}>
+  <Card title="Real-Time Tracking" icon="map-pin" href="#tracking">
+    Pinpoint your location and restlessness levels with GPS precision. View live maps and heatmaps of your explorations.
+  </Card>
+  <Card title="Adventure Logging" icon="book-open" href="#logging">
+    Capture notes, photos, and moods instantly. Organize logs by theme or intensity for easy review.
+  </Card>
+  <Card title="Community Challenges" icon="users" href="#challenges">
+    Join global quests from fellow stranniks. Compete, collaborate, and earn badges for your restless feats.
+  </Card>
+</Columns>
+
+## Who It's For
+
+Target restless souls like urban nomads, travel bloggers, and adventure seekers who can't sit still. You benefit if you juggle multiple trips, seek spontaneous discoveries, or need tools to channel neposeda energy productively. Professionals in dynamic fields, such as journalists or photographers, find it indispensable for on-the-move documentation.
+
+<Callout kind="tip">
+  New to mobile adventure apps? Neposeda stands out with its focus on restlessness metrics, helping you quantify and celebrate your mobility.
+</Callout>
+
+## Quick Start
+
+Launch your explorations in minutes.
+
+<Steps>
+  <Step title="Download" icon="download">
+    Get the app from your store.
+
+    <Tabs>
+      <Tab title="iOS" icon="apple">
+````bash
+Open App Store, search "Neposeda", tap Get.
+````
+      </Tab>
+      <Tab title="Android" icon="android">
+````bash
+Open Play Store, search "Neposeda", tap Install.
+````
+      </Tab>
+    </Tabs>
+  </Step>
+  <Step title="Sign Up" icon="user">
+    Create an account with email or social login. Verify via `{YOUR_VERIFICATION_CODE}` sent to your inbox.
+  </Step>
+  <Step title="First Track" icon="zap">
+    Grant location permissions and start your first restless session. Log a note like "City wander at dusk".
+  </Step>
+</Steps>
+
+## API Integration (Optional)
+
+Enhance Neposeda with custom apps.
+
+<CodeGroup tabs="JavaScript,Python">
+````javascript
+const response = await fetch('https://api.example.com/v1/tracks', {
+  method: 'POST',
+  headers: { 'Authorization': `Bearer ${YOUR_API_KEY}` },
+  body: JSON.stringify({ location: { lat: 37.7749, lng: -122.4194 } })
+});
+````
+````python
+import requests
+response = requests.post(
+  'https://api.example.com/v1/tracks',
+  headers={'Authorization': f'Bearer {YOUR_API_KEY}'},
+  json={'location': {'lat': 37.7749, 'lng': -122.4194}}
+)
+````
+</CodeGroup>
+
+## Navigation
+
+Dive deeper with these guides.
+
+<Columns cols={2}>
+  <Card title="Quickstart" icon="rocket" href="/quickstart">
+    Set up advanced tracking.
+  </Card>
+  <Card title="Authentication" icon="lock" href="/authentication">
+    Secure your data.
+  </Card>
+  <Card title="Changelog" icon="git-branch" href="/changelog">
+    Latest updates.
+  </Card>
+</Columns>
+
+<Callout kind="info">
+  Ready to roam? Start tracking now and embrace your inner strannik.
+</Callout>

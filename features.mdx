@@ -1,0 +1,128 @@
+---
+title: Exploring Features
+description: Dive into the core capabilities of the Neposeda app, including interactive tools and use cases for daily exploration.
+---
+
+## Overview
+
+Neposeda, powered by strannyuga strannik, transforms your daily routines into engaging adventures. You access interactive mapping, track personalized activities, and tackle daily challenges seamlessly. This guide walks you through core functionalities with practical examples.
+
+<Callout kind="info">
+  Neposeda uses the brand color `#3B82F6` for vibrant interfaces. Customize your experience via the settings panel.
+</Callout>
+
+## Core Functionalities Walkthrough
+
+Follow these steps to get started with Neposeda's essentials.
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Create your account at `https://dashboard.example.com/signup`.
+
+    ```bash
+    curl -X POST https://api.example.com/auth/register \
+      -H "Content-Type: application/json" \
+      -d '{"email": "user@example.com", "password": "securepass"}'
+    ```
+  </Step>
+  <Step title="Explore Dashboard" icon="layout-dashboard">
+    Navigate to your personalized dashboard to view maps and challenges.
+  </Step>
+  <Step title="Track First Activity" icon="map-pin">
+    Log your first activity using the mobile app or web interface.
+  </Step>
+</Steps>
+
+## Interactive Mapping Tools
+
+Neposeda offers powerful mapping tools for exploration. Switch between views using these tabs.
+
+<Tabs>
+  <Tab title="Street View" icon="map">
+    Visualize routes in detailed street mode.
+
+    <Image
+      src="https://via.placeholder.com/800x400/3B82F6/FFFFFF?text=Street+View"
+      alt="Neposeda street view map"
+      width="800"
+      height="400"
+    />
+  </Tab>
+  <Tab title="Satellite View" icon="globe">
+    Access satellite imagery for terrain analysis.
+
+    ```javascript
+    const map = L.map('map').setView([51.505, -0.09], 13);
+    L.tileLayer('https://api.example.com/tiles/{z}/{x}/{y}.png', {
+      attribution: 'Neposeda Maps'
+    }).addTo(map);
+    ```
+  </Tab>
+  <Tab title="Heatmap" icon="thermometer-sun">
+    Overlay activity heatmaps from your data.
+  </Tab>
+</Tabs>
+
+## Personalized Activity Tracking
+
+Track your movements and goals with Neposeda's intuitive tools.
+
+<Columns cols={2}>
+  <Card title="Daily Logs" icon="activity" href="#daily-logs">
+    Automatically records walks, runs, and explorations.
+  </Card>
+  <Card title="Goal Setting" icon="target" href="#goals">
+    Set custom targets like `>10km` weekly distance.
+  </Card>
+</Columns>
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  fetch('https://api.example.com/track/activity', {
+    method: 'POST',
+    headers: { 'Authorization': 'Bearer YOUR_TOKEN' },
+    body: JSON.stringify({
+      activity: 'walk',
+      distance: 5.2,
+      duration: 45
+    })
+  });
+  ```
+  ```python
+  import requests
+  response = requests.post(
+    'https://api.example.com/track/activity',
+    headers={'Authorization': 'Bearer YOUR_TOKEN'},
+    json={'activity': 'walk', 'distance': 5.2, 'duration': 45}
+  )
+  ```
+</CodeGroup>
+
+## Daily Challenge Integration
+
+Integrate challenges to gamify your day. View progress and earn badges.
+
+```mermaid
+graph TD
+    A[Start Day] --> B[Fetch Challenges]
+    B --> C[Complete Task]
+    C --> D[Log Activity]
+    D --> E[Earn Badge]
+    E --> A
+```
+
+<Expandable title="Advanced Challenge API" default-open="false">
+  Use these parameters for custom challenges.
+
+  <ParamField path="challengeId" param-type="string" required="true">
+    Unique challenge identifier.
+  </ParamField>
+
+  <ParamField query="userId" param-type="string" required="true">
+    Your user ID for personalization.
+  </ParamField>
+</Expandable>
+
+<Callout kind="tip">
+  Sync challenges with your calendar for better integration. Check [Quickstart](/quickstart) for setup.
+</Callout>

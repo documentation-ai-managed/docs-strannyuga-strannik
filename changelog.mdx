@@ -1,0 +1,101 @@
+---
+title: Changelog
+description: Track the evolution of Strannyuga Strannik with details on recent updates, bug fixes, and new features.
+---
+
+## Recent Updates
+
+Stay informed about the latest changes in Strannyuga Strannik, your Neposeda tracking solution. You receive new features, performance improvements, and critical fixes with each release.
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Added real-time tracking dashboard with live updates for Neposeda events
+- Introduced webhook support for custom notifications at `https://your-webhook-url.com/webhook`
+
+## Improvements
+
+- Enhanced UI responsiveness on mobile devices
+- Optimized API calls to reduce latency by 40%
+
+## Bug Fixes
+
+- Fixed intermittent sync issues with external data sources
+- Resolved memory leaks in long-running tracking sessions
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Customizable Neposeda alerts via email and Slack integrations
+- API endpoint for batch operations: `POST https://api.example.com/v1/tracks/batch`
+
+## Bug Fixes
+
+- Corrected authentication token refresh logic
+- Patched UI overflow issues in the settings panel
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## Initial Release
+
+- Core Neposeda tracking engine with real-time monitoring
+- User dashboard at `https://dashboard.example.com`
+- Basic API authentication using `{API_KEY}`
+
+## Breaking Changes
+
+- Updated API version to `v1` – migrate your endpoints accordingly
+
+</Update>
+
+## Upgrade Instructions
+
+Follow these steps to upgrade Strannyuga Strannik to the latest version. You ensure seamless integration with minimal downtime.
+
+<Steps>
+  <Step title="Check Current Version" icon="package">
+    Run the version check command in your project directory.
+  </Step>
+  <Step title="Install Latest" icon="download">
+    <CodeGroup tabs="npm,yarn">
+````bash
+npm install strannyuga-strannik@latest
+````
+````bash
+yarn add strannyuga-strannik@latest
+````
+    </CodeGroup>
+  </Step>
+  <Step title="Rebuild and Restart" icon="refresh-cw">
+    Rebuild your application and restart services.
+  </Step>
+  <Step title="Verify" icon="check-circle">
+    Test the new tracking endpoint: `GET https://api.example.com/v1/status`
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Subscribe to our RSS feed or GitHub releases for instant notifications on new versions.
+</Callout>
+
+## Next Steps
+
+Explore these resources to get the most from recent updates.
+
+<Columns cols={3}>
+  <Card title="Quickstart" icon="zap" href="/quickstart">
+    Set up tracking in under 5 minutes.
+  </Card>
+  <Card title="API Reference" icon="code" href="/authentication">
+    Authenticate and use new endpoints.
+  </Card>
+  <Card title="GitHub" icon="github" href="https://github.com/example/strannyuga-strannik" target="_blank" cta="View Releases">
+    Full release history and source code.
+  </Card>
+</Columns>

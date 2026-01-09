@@ -1,0 +1,27 @@
+---
+title: Strannyuga Strannik Fails to Sync
+description: Resolve Strannyuga Strannik sync issues in Neposeda.
+---
+
+## Symptoms
+
+- No new Strannyuga data shows in Neposeda
+- Sync error messages
+
+## Causes
+
+- Invalid authentication token
+- Network issues between Neposeda and Strannyuga
+
+## Quick Fix
+
+<Steps>
+  <Step title="Verify connection">
+    ````bash
+    curl -H "X-Strannik-Token: YOUR_TOKEN" https://api.strannyuga.com/ping
+    ````
+  </Step>
+  <Step title="Reauthorize integration">
+    Go to Neposeda → Integrations and reconnect Strannyuga Strannik.
+  </Step>
+</Steps>

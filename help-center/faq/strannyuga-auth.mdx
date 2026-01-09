@@ -1,0 +1,22 @@
+---
+title: How do I authenticate Strannyuga Strannik?
+description: Strannyuga Strannik authentication answer.
+---
+
+## Overview
+
+Neposeda requires you to link your Strannyuga Strannik account using your unique access token.
+
+## Steps
+
+1. Log into your Neposeda dashboard
+2. Navigate to "Integrations" → "Strannyuga Strannik"
+3. Click "Connect Account"
+4. Enter your Strannyuga access token
+5. Click "Authorize"
+
+## Example Code
+
+```bash
+curl -H "X-Strannik-Token: YOUR_TOKEN" https://api.neposedapro.com/strannik/info
+```
